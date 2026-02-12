@@ -2,10 +2,12 @@ Welcome to the MMT System wiki! This documentation provides an overview of how t
 
 # About
 
-The Modernized Military Transcript system is a distributed application consisting of two primary components that work together to manage military transcripts, academic institution administration, and learner records:
+The Modernized Military Transcript system is a distributed application consisting of multiple components that work together to manage military transcripts, academic institution administration, and learner records, enabling complex data consolidation from multiple data sources and the generation and sharing of PDF transcripts:
 
 - **[MMT Portal](mmt-portal.md)**: A Next.js-based frontend application providing the user interface
 - **[MMT Backend](mmt-backend.md)**: A Django-based backend API handling data consolidation, storage, and business logic
+- **[ELRR-SERVICES](Enterprise-Learner-Record-Repository-Services-(ELRR))** - serves as the record system for military learners' records
+- **[XIS](Experience-Index-Service-(XIS))** - where the indexed experiences are stored
 
 ## MMT Architecture
 
@@ -86,7 +88,7 @@ These workflows can be scheduled or triggered manually, keeping Portal data curr
 
 ### MMT Portal (Frontend)
 - **Framework**: Next.js 14.x with React 18.x
-- **Styling**: Tailwind CSS, Material-UI, Headless UI
+- **Styling**: Tailwind CSS, Headless UI
 - **State Management**: React Query
 - **HTTP Client**: Axios
 - **Testing**: Jest, Cypress, React Testing Library
@@ -98,6 +100,11 @@ These workflows can be scheduled or triggered manually, keeping Portal data curr
 - **Authentication**: Knox API tokens
 - **Storage**: Optional S3 integration for file imports
 
+## Authentication
+Previously, the MMT portal used Platform One (P1) authentication, where the UI redirected users to P1's SSO login page and the backend validated the returned JWT via the p1_auth package. Now, with P1 removed, the portal uses Django session authentication for users, eliminating the SSO redirect. CORS and CSRF settings are still set by environment variables, but user accounts will be created manually or through the admin rather than being auto created/updated from a JWT.
+
+To log in to the MMT portal locally, the user must first log in through the Django admin backend, which creates a session cookie in the browser. Once logged in through the admin, navigating to the frontend UI will automatically recognize the active session.
+
 ## User Roles and Access
 
 The integrated system supports multiple user types:
@@ -105,8 +112,6 @@ The integrated system supports multiple user types:
 - **Super Users**: Full system access via Django admin (Backend)
 - **AI Admins**: Manage academic institution members and data (Portal interface)
 - **Standard Users**: View and manage their own transcripts (Portal interface)
-
-Authentication tokens are managed by the Backend and used by the Portal for secure API requests.
 
 ## Key Integration Points
 
