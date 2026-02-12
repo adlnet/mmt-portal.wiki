@@ -1,9 +1,9 @@
 
 # MMT Portal
 
-A modern web portal for managing Modernized Military Transcript (MMT) operations. Built with Next.js, React, and Tailwind CSS, this application provides a comprehensive solution for transcript management, academic institution administration, and user tracking. This is purely they front end Application and relies on the MMT Backend to function. 
+A modern web portal for managing Modernized Military Transcript (MMT) operations. Built with Next.js, React, and Tailwind CSS, this application provides a comprehensive solution for transcript management, academic institution administration, and user tracking. This is purely the front end application and relies on the MMT Backend to function. 
 
-## [MMT-Backend](https://github.com/adlnet/mmt-portal)
+## [MMT-Backend](https://github.com/adlnet/mmt-backend)
 
 ## Table of Contents
 
@@ -67,7 +67,7 @@ Before you begin, ensure you have the following installed:
 Running the MMT Backend with this application is mandatory for the features and functionalities to work. 
 To see how to run the backend application, follow the link below:
 
-- **[MMT Backend](https://github.com/adlnet/mmt-backend)** github link 
+- **[MMT Backend](https://github.com/adlnet/mmt-backend)** GitHub link 
 
 ## Features
 

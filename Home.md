@@ -6,8 +6,8 @@ The Modernized Military Transcript system is a distributed application consistin
 
 - **[MMT Portal](mmt-portal.md)**: A Next.js-based frontend application providing the user interface
 - **[MMT Backend](mmt-backend.md)**: A Django-based backend API handling data consolidation, storage, and business logic
-- **[ELRR-SERVICES](Enterprise-Learner-Record-Repository-Services-(ELRR))** - serves as the record system for military learners' records
-- **[XIS](Experience-Index-Service-(XIS))** - where the indexed experiences are stored
+- **[ELRR-SERVICES](Enterprise-Learner-Record-Repository-Services-(ELRR))**: Serves as the record system for military learners' records
+- **[XIS](Experience-Index-Service-(XIS))**: Where the indexed experiences are stored
 
 ## MMT Architecture
 
@@ -101,7 +101,7 @@ These workflows can be scheduled or triggered manually, keeping Portal data curr
 - **Storage**: Optional S3 integration for file imports
 
 ## Authentication
-Previously, the MMT portal used Platform One (P1) authentication, where the UI redirected users to P1's SSO login page and the backend validated the returned JWT via the p1_auth package. Now, with P1 removed, the portal uses Django session authentication for users, eliminating the SSO redirect. CORS and CSRF settings are still set by environment variables, but user accounts will be created manually or through the admin rather than being auto created/updated from a JWT.
+Previously, the MMT portal used Platform One (P1) authentication, where the UI redirected users to P1's SSO login page and the backend validated the returned JWT via the p1_auth package. Now, with P1 removed, the portal uses Django session authentication for users, eliminating the SSO redirect. CORS and CSRF settings are still set by environment variables, but user accounts will be created manually or through the admin rather than being auto created/updated from a JWT.
 
 To log in to the MMT portal locally, the user must first log in through the Django admin backend, which creates a session cookie in the browser. Once logged in through the admin, navigating to the frontend UI will automatically recognize the active session.
 

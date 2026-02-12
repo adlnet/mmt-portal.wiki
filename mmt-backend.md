@@ -70,13 +70,13 @@ graph TD;
 | S3_BUCKET_NAME       | S3 bucket to pull files from for the Academic Institute Import workflow              |
 | STYLE_SHA            | SHA to use for whitelisting CSP style rules                                          |
 | TOKEN_LIFE_HOURS     | Set a default expiration time for a Knox API token                                   |
-| TOKEN_LIFE_FOREVER   | Disables automatic expiration for Knox API tokens, is overiden by `TOKEN_LIFE_HOURS` |
+| TOKEN_LIFE_FOREVER   | Disables automatic expiration for Knox API tokens, is overridden by `TOKEN_LIFE_HOURS` |
 | TOKEN_COUNT_PER_USER | Limit users to a certain number of tokens each                                       |
 
 
 ## Installation
 
-1. Clone the Github repository:
+1. Clone the GitHub repository:
     - ```git clone https://github.com/adlnet/mmt-backend.git```
     
 2. Open terminal at the root directory of the project.
