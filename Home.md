@@ -4,8 +4,8 @@ Welcome to the MMT System wiki! This documentation provides an overview of how t
 
 The Modernized Military Transcript system is a distributed application consisting of multiple components that work together to manage military transcripts, academic institution administration, and learner records, enabling complex data consolidation from multiple data sources and the generation and sharing of PDF transcripts:
 
-- **[MMT Portal](mmt-portal)**: A Next.js-based frontend application providing the user interface
-- **[MMT Backend](mmt-backend)**: A Django-based backend API handling data consolidation, storage, and business logic
+- **[MMT Portal](Modernized-Military-Transcript-Portal-(MMT-PORTAL))**: A Next.js-based frontend application providing the user interface
+- **[MMT Backend](Modernized-Military-Transcript-Backend(MMT-BACKEND))**: A Django-based backend API handling data consolidation, storage, and business logic
 - **[ELRR-SERVICES](Enterprise-Learner-Record-Repository-Services-(ELRR))**: Serves as the record system for military learners' records
 - **[XIS](Experience-Index-Service-(XIS))**: Where the indexed experiences are stored
 
