@@ -6,6 +6,11 @@ Learning experience metadata received from XIAs is stored in the Metadata Loadin
 
 XIS can syndicate its composite records to another XIS. One or more facets/dimensions can filter the record-set to transmit a subset of the overall composite record repository. In addition, the transmitted fieldset can be configured to contain redacted values for specified fields when information is considered too sensitive for syndication.
 
+## Role in MMT
+
+XIS serves as the source of ACE credit recommendations within the MMT system. ACE evaluates military trainings and occupations and publishes recommendations for how many academic credits a university may award. For example, a specific Army training may carry a recommendation of 3 semester hours in Science, or a military occupation like Captain may be worth 3 credits in Management and Leadership. The MMT Indexing Agent feeds these credit recommendations into XIS, where they can be reviewed and modified through the XMS Backend and XMS UI (more details: [XMS Backend](https://github.com/adlnet/ecc-openlxp-xms), [XMS UI](https://github.com/adlnet/ecc-openlxp-xms-ui)). The MMT Backend then pulls these recommendations from XIS and matches them against a service member's training records from [ELRR](Enterprise-Learner-Record-Repository-Services-(ELRR)) to generate a military transcript.
+
+
 ## [XIS](https://github.com/adlnet/ecc-openlxp-xis)
 
 ## Workflows
