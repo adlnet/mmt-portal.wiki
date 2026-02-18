@@ -7,7 +7,7 @@ There are database dependencies, but there's a [repo with a docker-compose](http
 
 ## Role in MMT
 
-The Enterprise Learner Record Repository Services (ELRR Services) is the primary source for a service member's learning history within the MMT system. It stores the military trainings they've completed, courses they’ve took, the military occupations they've held, and other learning experiences. The MMT Backend connects to ELRR via its Learner API, retrieves these records, and transforms them to match MMT's internal data model through an ETL process. This allows MMT to understand what training and experiences a service member has, which is then combined with ACE credit recommendations from [XIS](Experience-Index-Service-(XIS)) to generate a military transcript.
+The Enterprise Learner Record Repository Services (ELRR Services) is the primary source for a service member's learning history within the MMT system. It stores the military trainings they've completed, courses they’ve taken, the military occupations they've held, and other learning experiences. The MMT Backend connects to ELRR via its Learner API, retrieves these records, and transforms them to match MMT's internal data model through an ETL process. This allows MMT to understand what training and experiences a service member has, which is then combined with ACE credit recommendations from [XIS](Experience-Index-Service-(XIS)) to generate a military transcript.
 
 ## API Inventory
 The API Endpoints are documented interactively by swagger/openapi. Launch the application (locally or otherwise) and go to:

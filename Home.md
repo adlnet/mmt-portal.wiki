@@ -101,7 +101,7 @@ These workflows can be scheduled or triggered manually, keeping Portal data curr
 - **Storage**: Optional S3 integration for file imports
 
 ## Authentication
-Previously, the MMT portal used Platform One (P1) authentication, where the UI redirected users to P1's SSO login page and the backend validated the returned JWT via the p1_auth package (More details here: [p1-auth](https://github.com/adlnet/p1-auth)). Now, with P1 removed, the portal uses Django session authentication for users, eliminating the SSO redirect. CORS and CSRF settings are still set by environment variables, but user accounts will be created manually or through the admin rather than being auto created/updated from a JWT.
+Previously, the MMT portal used Platform One (P1) authentication, where the UI redirected users to P1's SSO login page and the backend validated the returned JWT via the p1-auth package (More details here: [p1-auth](https://github.com/adlnet/p1-auth)). Now, with P1 removed, the portal uses Django session authentication for users, eliminating the SSO redirect. CORS and CSRF settings are still set by environment variables, but user accounts will be created manually or through the admin rather than being auto created/updated from a JWT.
 
 To log in to the MMT portal locally, the user must first log in through the Django admin backend, which creates a session cookie in the browser. Once logged in through the admin, navigating to the frontend UI will automatically recognize the active session.
 
