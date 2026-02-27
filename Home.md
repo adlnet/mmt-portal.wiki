@@ -6,6 +6,7 @@ The Modernized Military Transcript system is a distributed application consistin
 
 - **[MMT Portal](Modernized-Military-Transcript-Portal-(MMT-PORTAL))**: A Next.js-based frontend application providing the user interface
 - **[MMT Backend](Modernized-Military-Transcript-Backend(MMT-BACKEND))**: A Django-based backend API handling data consolidation, storage, and business logic
+- **[MMT IA ACE](Modernized-Military-Transcript-Indexing-Agent-ACE-(MMT-IA-ACE))**: A Indexing Agent based off of XIA to index data from ACE
 - **[ELRR-SERVICES](Enterprise-Learner-Record-Repository-Services-(ELRR))**: Serves as the record system for military learners' records
 - **[XIS](Experience-Index-Service-(XIS))**: Where the indexed experiences are stored
 
