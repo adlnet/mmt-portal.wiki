@@ -3,42 +3,6 @@ The Modernized Military Transcript (MMT) Backend is the consolidated backend to 
 
 ## [MMT-Backend](https://github.com/adlnet/mmt-backend)
 
-## Data Flow Diagram
-
-```mermaid
----
-title: MMT Connected Systems
----
-graph TD;
-        subgraph Legend
-                1("System")-->|Existing|2("System");
-                1("System")-.->|Planned|2("System");
-        end
-        subgraph External
-                A[ACE];
-                CB[College Board];
-                P[Prometric];
-        end
-        subgraph P1
-                E[ELRR Services];
-                MIA[MMT Indexing Agent];
-                M[MMT Backend];
-                MMTUI[MMT UI];
-                XIS[XIS];
-                XMS[XMS Backend];
-                XMSUI[XMS UI];
-        end
-        A-->|Credit Recommendations|MIA;
-        CB & P -.->|Test Results|MIA;
-        MIA-->|Credit Recommendations|XIS;
-        MIA-.->|Test Results|E & M;
-        E-->|Learner Record|M;
-        XIS-->M;
-        XIS-->XMS;
-        XMS-->XMSUI;
-        M-->MMTUI;
-```
-
 ## Environment variables
 - The following environment variables are required:
 
@@ -114,10 +78,4 @@ This workflow loads ACE recommendations from the configured XIS instance.  It wi
 ### Academic Institute (AI) Import
 This workflow loads Academic Institute information from `/opt/imports` and any S3 buckets set in the environment variables.  Both CSV and Excel files (e.g. xlsx) are supported.  The file should be formatted to contain columns labeled `Name` containing the name of the AI, and `Email` for the user's email that should be assigned to the AI.  This will create `Academic Institutes` but will only assign existing `MMT Users` it won't create new ones.  Any `MMT Users` who are already assigned as admins in the AI will have their access revoked.  Users assigned in this way are put in the admin group of the AI, meaning that they are able to add and remove members of the AI.  There is a toggle in the AI `managed by import`, toggling this off will remove the AI from being managed via this process, and will instead have to be manually controlled via the Django Admin.
 
-## Logs
-Logging is written to standard output and the file specified by the LOG_PATH environment variable.
-
-## License
-
- This project uses the [MIT](http://www.apache.org/licenses/LICENSE-2.0) license.
   
